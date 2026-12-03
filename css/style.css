@@ -2216,3 +2216,18 @@ p, li, blockquote {
   flex-direction: column;
   justify-content: flex-end;
 }
+
+
+/* --- FAQ PAGE --- */
+/* Accordion reuses the .level-* classes from the families page. */
+.faq-group-headline { font-size: clamp(1.6rem, 2.6vw, 2.3rem); }
+.faq-q {
+  font-size: 1.02rem;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  line-height: 1.35;
+}
+.faq-panel p + p { margin-top: 14px; }
+.faq-panel a { color: var(--orange); font-weight: 600; }
+.faq-panel a:hover { opacity: 0.7; }
+.families-section-stone .level-item { background: var(--white); }
